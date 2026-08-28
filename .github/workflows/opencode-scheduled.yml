@@ -23,7 +23,7 @@ jobs:
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         with:
-          model: openrouter/google/gemini-2.0-flash-001
+          model: openrouter/anthropic/claude-sonnet-4-5-20250929
           prompt: |
             Review the codebase for any TODO comments and create a summary.
             If you find issues worth addressing, open an issue to track them.
