@@ -1,10 +1,9 @@
 name = "nyx-panel"
-main = "src/index.ts"
 compatibility_date = "2024-12-01"
 compatibility_flags = ["nodejs_compat"]
 
-# Worker-only mode (no static files)
-workers_dev = true
+# Pages configuration
+pages_build_output_dir = "public"
 
 # D1 Database (uncomment after creating)
 # [[d1_databases]]

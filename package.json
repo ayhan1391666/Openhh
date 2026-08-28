@@ -1,8 +1,6 @@
 {
-  "name": "nyx-panel-worker",
+  "name": "nyx-panel",
   "version": "2.4.4",
-  "description": "Nyx Panel - Cloudflare Worker Edition",
-  "main": "src/index.ts",
   "scripts": {
     "deploy": "wrangler deploy",
     "dev": "wrangler dev"
