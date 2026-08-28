@@ -2,14 +2,14 @@
   "name": "nyx-panel",
   "version": "2.4.4",
   "scripts": {
-    "deploy": "wrangler deploy",
-    "dev": "wrangler dev"
+    "deploy": "wrangler pages deploy public",
+    "dev": "wrangler pages dev public"
   },
   "dependencies": {
     "hono": "^4.6.0"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20241201.0",
-    "wrangler": "^3.90.0"
+    "@cloudflare/workers-types": "^4.20260702.1",
+    "wrangler": "^3.114.17"
   }
 }
