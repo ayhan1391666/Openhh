@@ -13,7 +13,5 @@ backend/prisma/dev.db-journal
 .env.local
 
 # Frontend / Backend build temp outputs
-frontend/dist/
-backend/dist/
 .DS_Store
 Thumbs.db
