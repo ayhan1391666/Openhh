@@ -3,7 +3,7 @@ main = "src/index.ts"
 compatibility_date = "2024-12-01"
 compatibility_flags = ["nodejs_compat"]
 
-# Worker-only configuration
+# Worker-only mode (no static files)
 workers_dev = true
 
 # D1 Database (uncomment after creating)
@@ -19,6 +19,3 @@ workers_dev = true
 
 [vars]
 ADMIN_USER = "admin"
-
-[build]
-command = "npm install"
