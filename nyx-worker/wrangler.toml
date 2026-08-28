@@ -3,18 +3,22 @@ main = "src/index.ts"
 compatibility_date = "2024-12-01"
 compatibility_flags = ["nodejs_compat"]
 
-[[d1_databases]]
-binding = "DB"
-database_name = "nyx-panel-db"
-database_id = "REPLACE_WITH_YOUR_DATABASE_ID"
+# Worker-only configuration
+workers_dev = true
 
-[[kv_namespaces]]
-binding = "SESSIONS"
-id = "REPLACE_WITH_YOUR_KV_ID"
+# D1 Database (uncomment after creating)
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "nyx-panel-db"
+# database_id = "YOUR_DATABASE_ID"
+
+# KV Namespace (uncomment after creating)
+# [[kv_namespaces]]
+# binding = "SESSIONS"
+# id = "YOUR_KV_ID"
 
 [vars]
 ADMIN_USER = "admin"
 
-[dev]
-ip = "0.0.0.0"
-port = 8787
+[build]
+command = "npm install"
